@@ -1,6 +1,6 @@
+﻿
 
-
-\# DhanBodh
+# DhanBodh
 
 
 
@@ -8,7 +8,7 @@ An AI-powered financial literacy and fraud-protection assistant for Indian citiz
 
 
 
-\## Main Objective
+## Main Objective
 
 
 
@@ -20,41 +20,41 @@ It provides educational guidance, not personalised financial or legal advice.
 
 
 
-\## Core Features
+## Core Features
 
 
 
-1\. Bill and Receipt Scam Checker
+1. Bill and Receipt Scam Checker
 
-2\. Financial and Legal Document Explainer
+2. Financial and Legal Document Explainer
 
-3\. Property and Land Guidance
+3. Property and Land Guidance
 
-4\. Government Scheme Finder
+4. Government Scheme Finder
 
-5\. Loan, EMI and Investment Planner
-
-
-
-\## Tech Stack
+5. Loan, EMI and Investment Planner
 
 
 
-\- Frontend: Next.js, Tailwind CSS
-
-\- Backend: Express
-
-\- Database: MongoDB
-
-\- Auth: JWT
-
-\- AI: Gemini and OpenAI APIs
-
-\- Deployment: Vercel and Render
+## Tech Stack
 
 
 
-\## Setup
+- Frontend: Next.js, Tailwind CSS
+
+- Backend: Express
+
+- Database: MongoDB
+
+- Auth: JWT
+
+- AI: Gemini and OpenAI APIs
+
+- Deployment: Vercel and Render
+
+
+
+## Setup
 
 
 
