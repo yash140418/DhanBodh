@@ -1,30 +1,64 @@
+
+
+\# DhanBodh
+
+
+
+An AI-powered financial literacy and fraud-protection assistant for Indian citizens.
+
+
+
 \## Main Objective
 
 
 
-ArthaMitra aims to develop an intelligent, multi-model AI assistant that makes complex financial, legal and general information accessible to ordinary citizens.
+DhanBodh makes complex financial and legal information accessible to ordinary citizens. It classifies each question, routes it to suitable AI models, compares and cross-verifies their responses against reliable sources, and combines them into one simple explanation.
 
 
 
-Its central approach involves training a query-classification model to understand user questions, identify their domains and route them to appropriate AI models. Responses from multiple relevant models are then collected, compared, cross-verified against available information and combined into a single, well-supported answer.
+It provides educational guidance, not personalised financial or legal advice.
 
 
 
-Rather than relying on a single model's response, the system aims to improve answer reliability through multi-model collaboration and verification, while presenting the final explanation in the simplest language possible.
+\## Core Features
 
 
 
-The platform applies this approach to five major areas:
+1\. Bill and Receipt Scam Checker
+
+2\. Financial and Legal Document Explainer
+
+3\. Property and Land Guidance
+
+4\. Government Scheme Finder
+
+5\. Loan, EMI and Investment Planner
 
 
 
-1\. Bill and Receipt Fraud Detection.
+\## Tech Stack
 
-2\. Financial and Legal Document Explanation.
 
-3\. Property and Land Guidance.
 
-4\. Government Scheme Discovery.
+\- Frontend: Next.js, Tailwind CSS
 
-5\. Loan, EMI and Investment Planning.
+\- Backend: Express
+
+\- Database: MongoDB
+
+\- Auth: JWT
+
+\- AI: Gemini and OpenAI APIs
+
+\- Deployment: Vercel and Render
+
+
+
+\## Setup
+
+
+
+Coming soon.
+
+
 
